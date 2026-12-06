@@ -3,589 +3,357 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antony Aquino — Ingeniería en Sistemas</title>
-<meta name="description" content="Portafolio de Antony Aquino, estudiante de Ingeniería en Sistemas (UMG) en Guatemala. Software escalable y seguro con C#, .NET, SQL, automatización con IA y ERP en la nube.">
-<meta name="theme-color" content="#05070D">
-<meta name="color-scheme" content="dark">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_GT">
+<title>Antony Aquino — Ingeniería en Sistemas · Guatemala</title>
+<meta name="description" content="Portafolio de Antony Aquino, estudiante de Ingeniería en Sistemas en la UMG, Guatemala. Software escalable y seguro con C#, .NET, SQL, ERP, automatización e IA.">
+<meta name="theme-color" content="#08090A">
 <meta property="og:title" content="Antony Aquino — Ingeniería en Sistemas">
-<meta property="og:description" content="Construyo software escalable y seguro. Proyectos, skills, trayectoria y contacto.">
-<meta name="twitter:card" content="summary">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:description" content="Construyo software escalable y seguro. Proyectos, skills y contacto.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&display=swap" rel="stylesheet">
-<script>
-  /* .js solo si hay movimiento permitido: oculta únicamente lo que se anima */
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');
-</script>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
 </head>
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-<!-- Filtro de refracción (mejora progresiva, solo Chromium) -->
-<svg class="svgdefs" width="0" height="0" aria-hidden="true" focusable="false">
-  <filter id="glass" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency="0.006 0.01" numOctaves="2" seed="7" result="noise"/>
-    <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
-  </filter>
-</svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs id="lens-defs"></defs></svg>
 
-<!-- Atmósfera ambiental -->
-<div class="atmos" id="atmos" aria-hidden="true">
-  <span class="orb orb--blue"></span>
-  <span class="orb orb--cyan"></span>
-  <span class="orb orb--indigo"></span>
-  <span class="orb orb--amber"></span>
-  <span class="grain"></span>
-</div>
+<div id="pre" aria-hidden="true"><div class="pre-in"><span class="pre-logo">AQ</span><div class="pre-st"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+<div class="tbar" aria-hidden="true"><i></i></div>
 
-<div class="pre" id="pre" aria-hidden="true">
-  <span class="pre__logo" id="preLogo">AQ</span>
-  <span class="pre__bar"><span id="preBar"></span></span>
-</div>
-
-<header class="nav" id="nav">
-  <div class="nav__pill glass glass--refract" id="navPill">
-    <a class="nav__logo" href="#inicio" aria-label="Antony Aquino, ir al inicio">AQ</a>
-    <nav class="nav__links" id="navLinks" aria-label="Principal">
-      <span class="nav__ind" id="navInd" aria-hidden="true"></span>
-      <a href="#sobre-mi" data-sec="sobre-mi">Sobre mí</a>
-      <a href="#proyectos" data-sec="proyectos">Proyectos</a>
-      <a href="#skills" data-sec="skills">Skills</a>
-      <a href="#trayectoria" data-sec="trayectoria">Trayectoria</a>
-    </nav>
-    <a class="btn btn--primary btn--sm nav__cta magnetic" href="#contacto">Contáctame</a>
-    <button class="nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
-    <span class="nav__progress" aria-hidden="true"><span id="progressBar"></span></span>
-  </div>
+<header class="hd" id="hd">
+<a class="logo lg lg-pill" href="#inicio" aria-label="Antony Aquino, inicio"><span>AQ</span></a>
+<nav class="nav lg lg-pill" id="nav" aria-label="Principal">
+<i class="nav-i" aria-hidden="true"></i>
+<a href="#inicio" data-s="inicio,sobre">Inicio</a><a href="#proyectos" data-s="proyectos">Proyectos</a><a href="#skills" data-s="skills">Skills</a><a href="#trayectoria" data-s="trayectoria">Trayectoria</a><a href="#contacto" data-s="contacto">Contacto</a>
+</nav>
+<button class="menu-btn lg lg-pill" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-lb">Menú</span></button>
 </header>
 
-<div class="menu" id="menu" aria-hidden="true" inert>
-  <nav class="menu__nav" aria-label="Menú móvil">
-    <a href="#inicio">Inicio</a>
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#proyectos">Proyectos</a>
-    <a href="#skills">Skills</a>
-    <a href="#trayectoria">Trayectoria</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
-  <p class="menu__foot">antonyaquino444@gmail.com<br>+502 5265 8783</p>
+<div class="menu" id="menu" role="dialog" aria-label="Menú">
+<ul>
+<li><a href="#inicio"><span class="mono">00</span>Inicio</a></li>
+<li><a href="#sobre"><span class="mono">01</span>Sobre mí</a></li>
+<li><a href="#proyectos"><span class="mono">02</span>Proyectos</a></li>
+<li><a href="#skills"><span class="mono">03</span>Skills</a></li>
+<li><a href="#trayectoria"><span class="mono">04</span>Trayectoria</a></li>
+<li><a href="#contacto"><span class="mono">05</span>Contacto</a></li>
+</ul>
+<p class="mono menu-f">antonyaquino444@gmail.com<br>+502 5265 8783</p>
 </div>
 
-<main id="contenido">
+<main id="main">
 
-  <!-- HERO -->
-  <section class="hero" id="inicio" aria-labelledby="nombre">
-    <div class="wrap hero__in">
-      <p class="pill glass" data-hero><span class="pill__dot" aria-hidden="true"></span>Disponible para prácticas y puestos junior · Guatemala</p>
-      <h1 class="hero__h1" id="nombre">
-        <span class="ln"><span>Construyo software</span></span>
-        <span class="ln"><span>escalable y <em class="grad">seguro.</em></span></span>
-      </h1>
-      <p class="hero__rot" data-hero>
-        <span class="hero__rotlabel">Especializado en</span>
-        <span class="rot" id="rot" aria-hidden="true"><span>C# y .NET</span><span>Bases de datos</span><span>Automatización con IA</span><span>ERP en la nube</span></span>
-        <span class="sr">C# y .NET, bases de datos, automatización con IA y ERP en la nube.</span>
-      </p>
-      <p class="hero__p" data-hero>Estudiante de Ingeniería en Sistemas con dominio en C#, .NET y SQL. Experiencia en entornos bancarios y administrativos con enfoque en soluciones robustas y escalables.</p>
-      <div class="hero__btns" data-hero>
-        <a class="btn btn--primary magnetic" href="#proyectos">Ver proyectos</a>
-        <a class="btn btn--glass magnetic" href="#contacto">Contáctame</a>
-      </div>
+<section class="hero" id="inicio" aria-labelledby="h1">
+<canvas id="stitch" aria-hidden="true"></canvas>
+<div class="hero-in">
+<p class="mono hero-tag" data-h>Ingeniería en Sistemas · UMG · 7mo semestre</p>
+<h1 id="h1" aria-label="Antony Aquino"><span class="hw" aria-hidden="true">ANTONY</span> <span class="hw" aria-hidden="true">AQUINO</span></h1>
+<div class="hero-b">
+<div class="hero-bl">
+<p class="lead" data-h>Construyo software escalable y seguro.</p>
+<p class="spec" data-h>Especializado en <span class="rot"><span>C# &amp; .NET</span><span>MySQL &amp; SQL</span><span>Ciberseguridad</span><span>IA &amp; Agentes MCP</span></span></p>
+<p class="hero-p" data-h>Estudiante de Ingeniería en Sistemas con dominio en C#, .NET y SQL. Experiencia en entornos bancarios y administrativos con enfoque en soluciones robustas y escalables.</p>
+<div class="cta" data-h><a class="btn btn--p lg lg-btn" href="#proyectos" data-mag><span>Ver proyectos</span></a><a class="btn lg lg-btn" href="#contacto" data-mag><span>Contáctame</span></a></div>
+</div>
+</div>
+<p class="mono avail" data-h><i aria-hidden="true"></i>Disponible para oportunidades · Guatemala / Remoto</p>
+</div>
+<div class="lens-w" id="lens" aria-hidden="true"><div class="lens lg"></div></div>
+</section>
 
-      <div class="hero__visual" id="heroVisual" data-hero>
-        <div class="hcard glass glass--refract">
-          <figure class="hcard__photo">
-            <img src="antony-perfil.png" width="1024" height="900" alt="Retrato de Antony Aquino" decoding="async" fetchpriority="high">
-            <figcaption class="hcard__cap"><strong>Antony Aquino</strong><span>Ingeniería en Sistemas · UMG</span></figcaption>
-          </figure>
-        </div>
-        <div class="mini mini--a" data-depth="10"><div class="mini__f glass"><span class="mini__k">UMG</span><span class="mini__v">7mo semestre</span></div></div>
-        <div class="mini mini--b" data-depth="7"><div class="mini__f glass"><span class="mini__k">Stack principal</span><span class="mini__v">C# · .NET · SQL</span></div></div>
-        <div class="mini mini--c" data-depth="9"><div class="mini__f glass"><span class="mini__k">También</span><span class="mini__v">ERP · Docker · IA</span></div></div>
-      </div>
-    </div>
-  </section>
+<section class="sec sobre" id="sobre" data-n="01" aria-labelledby="t-sobre">
+<span class="seg" aria-hidden="true"><i></i></span><span class="knot" aria-hidden="true"><b>01</b></span>
+<div class="wrap sobre-g">
+<div class="sobre-l">
+<p class="mono lbl">01 — Sobre mí</p>
+<h2 id="t-sobre" class="h2"><span class="ln"><span>¿Quién soy?</span></span></h2>
+<div class="big" id="big">
+<p>Tengo 20 años y soy estudiante de 7mo semestre de Ingeniería en Sistemas en la Universidad Mariano Gálvez de Guatemala. Mi formación me ha dado una base sólida en programación, bases de datos y arquitectura de software.</p>
+<p>He tenido experiencia práctica en entornos bancarios y administrativos, lo que me ha dado perspectiva sobre cómo la tecnología resuelve problemas reales del mundo empresarial.</p>
+<p>Me caracterizo por mi responsabilidad, rapidez de aprendizaje y orientación a resultados. Busco crecer profesionalmente en el área tecnológica, aportando soluciones bien diseñadas y escalables.</p>
+</div>
+</div>
+<div class="sobre-r">
+<figure class="card foto" data-in><img src="antony-perfil.webp" width="720" height="633" alt="Retrato de Antony Aquino" loading="lazy" decoding="async"></figure>
+<div class="stats" data-in>
+<div class="card stat"><b><span data-count="7">7</span>mo</b><span class="mono">Semestre UMG</span></div>
+<div class="card stat"><b><span data-count="2">2</span>+</b><span class="mono">Años de práctica</span></div>
+<div class="card stat"><b><span data-count="3">3</span></b><span class="mono">Certs. oficiales</span></div>
+</div>
+<aside class="card ficha" aria-label="Ficha de datos" data-in>
+<dl>
+<div><dt class="mono">Nombre</dt><dd>Antony Steven Aquino</dd></div>
+<div><dt class="mono">Edad</dt><dd>20 años</dd></div>
+<div><dt class="mono">Carrera</dt><dd>Ing. en Sistemas, 7mo semestre</dd></div>
+<div><dt class="mono">Universidad</dt><dd>Universidad Mariano Gálvez</dd></div>
+<div><dt class="mono">Idiomas</dt><dd>Español nativo · Inglés B1</dd></div>
+<div><dt class="mono">Stack principal</dt><dd>C# &amp; SQL</dd></div>
+<div><dt class="mono">Ubicación</dt><dd>Guatemala · Home Office / Presencial</dd></div>
+</dl>
+<p class="mono ficha-f"><i aria-hidden="true"></i>Listo para trabajar</p>
+</aside>
+</div>
+</div>
+</section>
 
-  <!-- 01 SOBRE MÍ -->
-  <section class="sec" id="sobre-mi" aria-labelledby="t-about">
-    <div class="wrap">
-      <header class="sec-head" data-r>
-        <p class="eyebrow">01 — Sobre mí</p>
-        <h2 id="t-about">Quién soy</h2>
-        <p class="lead">Estudiante de Ingeniería en Sistemas en Guatemala, con experiencia práctica en entornos bancarios y administrativos.</p>
-      </header>
+<div class="band" style="--a:#B5251D;--b:#E2A82B" aria-hidden="true"><svg width="100%" height="48" focusable="false"><defs><pattern id="g1" width="48" height="48" patternUnits="userSpaceOnUse"><path fill="var(--a)" d="M16 0h16v8H16zM8 8h32v8H8zM0 16h48v16H0zM8 32h32v8H8zM16 40h16v8H16z"/><path fill="var(--b)" d="M16 16h16v16H16z"/></pattern></defs><rect x="0" y="0" width="100%" height="48" fill="url(#g1)"/></svg></div>
 
-      <div class="about">
-        <div class="about__card glass" data-r>
-          <div class="about__text" id="aboutText">
-            <p>Tengo 20 años y soy estudiante de 7mo semestre de Ingeniería en Sistemas en la Universidad Mariano Gálvez de Guatemala. Mi formación me ha dado una base sólida en programación, bases de datos y arquitectura de software.</p>
-            <p>He tenido experiencia práctica en entornos bancarios y administrativos, lo que me ha dado perspectiva sobre cómo la tecnología resuelve problemas reales de un negocio.</p>
-            <p>Me caracterizo por mi responsabilidad, rapidez de aprendizaje y orientación a resultados. Busco crecer en el área tecnológica aportando soluciones bien diseñadas y escalables.</p>
-          </div>
-          <p class="about__loc">Guatemala · Presencial &amp; remoto</p>
-        </div>
+<section class="sec pj" id="proyectos" data-n="02" aria-labelledby="t-pj">
+<span class="seg" aria-hidden="true"><i></i></span><span class="knot" aria-hidden="true"><b>02</b></span>
+<div class="wrap">
+<p class="mono lbl">02 — Proyectos</p>
+<h2 id="t-pj" class="h2"><span class="ln"><span>Proyectos</span></span> <span class="ln"><span>desarrollados</span></span></h2>
+<p class="pj-in" data-in>Ocho proyectos reales, de escritorio a la nube.</p>
+</div>
+<div class="pj-stack">
+<article class="pc" style="--i:0" aria-labelledby="pt01">
+<div class="pc-in">
+<div class="pc-img"><svg class="fxart" viewBox="0 0 960 500" role="img" aria-label="Ilustración: fotos y hoja de Excel convertidas a WebP y cargadas como borrador" preserveAspectRatio="xMidYMid slice"><defs><pattern id="fxp" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="#E2A82B" d="M12 0h8v8h-8zM4 8h24v8H4zM4 16h24v8H4zM12 24h8v8h-8z"/></pattern></defs><rect width="960" height="500" fill="#0D0E10"/><rect width="960" height="500" fill="url(#fxp)" opacity=".06"/><g font-family="Geist Mono,monospace" font-weight="500" font-size="17" fill="#ECECE8"><rect x="50" y="70" width="210" height="140" fill="#ECECE8" opacity=".9"/><path d="M50 210l60-72 46 46 36-30 68 56z" fill="#B5251D"/><rect x="190" y="96" width="26" height="26" fill="#E2A82B"/><text x="50" y="240">fotos.jpg</text><rect x="50" y="290" width="210" height="110" fill="#1E7B5E"/><path d="M50 327h210M50 364h210M120 290v110M190 290v110" stroke="#0D0E10" stroke-width="2"/><text x="50" y="430">hoja.xlsx</text><path d="M286 230h60M330 212l20 18-20 18" fill="none" stroke="#E2A82B" stroke-width="6"/><rect x="372" y="70" width="290" height="330" fill="#17181B" stroke="#26282C" stroke-width="2"/><rect x="392" y="92" width="250" height="14" fill="#ECECE8" opacity=".85"/><text x="392" y="160" fill="#E2A82B">convertir a WebP</text><text x="392" y="205">mejorar luz</text><text x="392" y="250">quitar fondo</text><text x="392" y="295">nombre sugerido por IA</text><rect x="392" y="332" width="150" height="34" fill="#B5251D"/><text x="406" y="355">borrador</text><path d="M688 230h40M714 212l20 18-20 18" fill="none" stroke="#E2A82B" stroke-width="6"/><g stroke="#26282C" stroke-width="2" fill="#17181B"><rect x="760" y="50" width="170" height="68"/><rect x="760" y="130" width="170" height="68"/></g><rect x="772" y="62" width="36" height="36" fill="#3A4FA3"/><rect x="772" y="142" width="36" height="36" fill="#B5251D"/><g font-size="13" fill="#8D9096"><text x="822" y="82">producto 01</text><text x="822" y="162">producto 02</text></g><g fill="#ECECE8" opacity=".85"><rect x="822" y="92" width="64" height="11"/><rect x="822" y="172" width="64" height="11"/></g></g></svg></div>
+<span class="pc-num mono" aria-hidden="true">01 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Automatización · IA · Imágenes</p>
+<h3 id="pt01">FX Images — Carga Masiva de Productos</h3>
+<p class="desc">Aplicación de escritorio en Python que toma las fotos del cliente y una hoja de Excel, las convierte a WebP, mejora la luz y quita el fondo, y crea cada producto como borrador en la tienda. Una IA sugiere nombres y elige las mejores fotos.</p>
+<ul class="chips" aria-label="Tecnologías"><li>Python</li><li>IA</li><li>REST API</li><li>Excel</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/fximageswordpres" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:1" aria-labelledby="pt02">
+<div class="pc-in">
+<div class="pc-img"><img src="erpimagen.webp" width="1280" height="370" alt="Captura del ERP Odoo desplegado con Docker" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">02 / 08</span>
+<div class="pc-pan lg lg-card pc-pan--l">
+<p class="cat mono">ERP · DevOps · Base de Datos</p>
+<h3 id="pt02">ERP en la Nube con Odoo y Docker</h3>
+<p class="desc">Implementación de Odoo desplegado con Docker Compose sobre PostgreSQL, configurado con los módulos de ventas, compras, inventario y facturación para la operación completa de un negocio.</p>
+<ul class="chips" aria-label="Tecnologías"><li>Odoo</li><li>Docker</li><li>PostgreSQL</li><li>Linux</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/odoo-erp" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:2" aria-labelledby="pt03">
+<div class="pc-in">
+<div class="pc-img"><img src="musicalimagen.webp" width="1024" height="514" alt="Captura del sitio interactivo de la banda guatemalteca" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">03 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Frontend · 3D · Multimedia</p>
+<h3 id="pt03">Sitio Web Interactivo para Banda Guatemalteca</h3>
+<p class="desc">Sitio web inmersivo para una banda guatemalteca, construido con Next.js y escenas 3D en Three.js. Presenta la identidad visual del grupo con navegación interactiva, animaciones y contenido multimedia.</p>
+<ul class="chips" aria-label="Tecnologías"><li>Next.js</li><li>Three.js</li><li>React</li><li>Vercel</li></ul>
+<div class="pc-act"><span class="off mono">Demo a solicitud</span></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:3" aria-labelledby="pt04">
+<div class="pc-in">
+<div class="pc-img"><img src="Crudimagen.webp" width="1280" height="638" alt="Pantalla del sistema de inventario con tabla de productos y botones de agregar, actualizar y eliminar" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">04 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Backend · Base de Datos · Escritorio</p>
+<h3 id="pt04">Sistema de Inventario</h3>
+<p class="desc">Aplicación de escritorio para gestión de inventario con C# y .NET, conectada a base de datos SQL. Incluye control de productos, stock y reportes.</p>
+<ul class="chips" aria-label="Tecnologías"><li>C#</li><li>.NET</li><li>SQL</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/inventariogitt" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:4" aria-labelledby="pt05">
+<div class="pc-in">
+<div class="pc-img"><img src="viajesimagen.webp" width="1280" height="578" alt="Captura de la app de bitácora de viajes" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">05 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Backend · Base de Datos · CRUD</p>
+<h3 id="pt05">Bitácora de Viajes</h3>
+<p class="desc">App de escritorio para registrar y gestionar viajes. CRUD completo con MySQL: guardar, editar y eliminar registros con lugar, fecha y costo.</p>
+<ul class="chips" aria-label="Tecnologías"><li>C#</li><li>WinForms</li><li>MySQL</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/viajes" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:5" aria-labelledby="pt06">
+<div class="pc-in">
+<div class="pc-img"><img src="excelimagen.webp" width="1058" height="536" alt="Reporte de ventas exportado a Excel" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">06 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Backend · Base de Datos · Herramientas</p>
+<h3 id="pt06">Sistema de Reportes de Ventas</h3>
+<p class="desc">Genera reportes dinámicos de productos más vendidos, ingresos y ventas por día. Exportación directa a Excel usando ClosedXML.</p>
+<ul class="chips" aria-label="Tecnologías"><li>MySQL</li><li>WinForms</li><li>Excel</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/reportsForm" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:6" aria-labelledby="pt07">
+<div class="pc-in">
+<div class="pc-img"><img src="extensionimagen.webp" width="1024" height="520" alt="Panel lateral flotante de la extensión para Chrome" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">07 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Extensión Web · Side Panel · Productividad</p>
+<h3 id="pt07">Lateral Panel Extension — Chrome</h3>
+<p class="desc">Panel lateral flotante estilo Opera para Google Chrome con acceso instantáneo a WhatsApp, Instagram, TikTok, Discord y Twitch sin salir de la pestaña actual. Desarrollado con Manifest V3, Shadow DOM y animaciones GPU a 120 FPS sin dependencias.</p>
+<ul class="chips" aria-label="Tecnologías"><li>Chrome MV3</li><li>JavaScript</li><li>Side Panel API</li><li>Shadow DOM</li></ul>
+<div class="pc-act"><a class="btn lg lg-btn" href="https://github.com/AntonyAquino/lateral-panel-extension" target="_blank" rel="noopener" data-mag><span>Ver en GitHub</span><span aria-hidden="true">→</span></a></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+<article class="pc" style="--i:7" aria-labelledby="pt08">
+<div class="pc-in">
+<div class="pc-img"><img src="skilluimagen.webp" width="1024" height="523" alt="Vista previa de SkillU, marketplace universitario" loading="lazy" decoding="async" style="object-position:left top"></div>
+<span class="pc-num mono" aria-hidden="true">08 / 08</span>
+<div class="pc-pan lg lg-card">
+<p class="cat mono">Marketplace · Servicios · Web App</p><span class="status mono">En desarrollo</span>
+<h3 id="pt08">SkillU — Marketplace Universitario</h3>
+<p class="desc">Una plataforma guatemalteca donde universitarios ofrecen servicios de calidad en una plataforma segura y confiable. Marketplace universitario para conectar talento estudiantil verificado con personas que necesitan apoyo académico y servicios especializados.</p>
+<ul class="chips" aria-label="Tecnologías"><li>HTML/CSS</li><li>JavaScript</li><li>UI/UX</li><li>Vercel</li></ul>
+<div class="pc-act"><span class="off mono">Próximamente</span></div>
+</div>
+<div class="pc-shade" aria-hidden="true"></div>
+</div>
+</article>
+</div>
+</section>
 
-        <ul class="bento">
-          <li class="tile glass" data-r><span class="tile__n"><span class="num" data-to="20" data-suffix="">20</span></span><span class="tile__t">años</span><span class="tile__s">Más de 2 años de experiencia en práctica</span></li>
-          <li class="tile glass" data-r><span class="tile__n"><span class="num" data-to="7" data-suffix="mo">7mo</span></span><span class="tile__t">semestre</span><span class="tile__s">Mariano Gálvez (UMG), en curso</span></li>
-          <li class="tile glass" data-r><span class="tile__n"><span class="num" data-to="3" data-suffix="">3</span></span><span class="tile__t">certificaciones</span><span class="tile__s">INTECAP · USAC</span></li>
-          <li class="tile glass" data-r><span class="tile__n">B1</span><span class="tile__t">inglés</span><span class="tile__s">Español nativo</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<div class="band" style="--a:#1E7B5E;--b:#E2A82B" aria-hidden="true"><svg width="100%" height="48" focusable="false"><defs><pattern id="g2" width="64" height="48" patternUnits="userSpaceOnUse"><rect x="0" y="40" width="8" height="8" fill="var(--a)"/><rect x="0" y="40" width="8" height="4" fill="var(--b)"/><rect x="8" y="32" width="8" height="16" fill="var(--a)"/><rect x="8" y="32" width="8" height="4" fill="var(--b)"/><rect x="16" y="24" width="8" height="24" fill="var(--a)"/><rect x="16" y="24" width="8" height="4" fill="var(--b)"/><rect x="24" y="16" width="8" height="32" fill="var(--a)"/><rect x="24" y="16" width="8" height="4" fill="var(--b)"/><rect x="32" y="8" width="8" height="40" fill="var(--a)"/><rect x="32" y="8" width="8" height="4" fill="var(--b)"/><rect x="40" y="16" width="8" height="32" fill="var(--a)"/><rect x="40" y="16" width="8" height="4" fill="var(--b)"/><rect x="48" y="24" width="8" height="24" fill="var(--a)"/><rect x="48" y="24" width="8" height="4" fill="var(--b)"/><rect x="56" y="32" width="8" height="16" fill="var(--a)"/><rect x="56" y="32" width="8" height="4" fill="var(--b)"/></pattern></defs><rect x="0" y="0" width="100%" height="48" fill="url(#g2)"/></svg></div>
 
-  <!-- 02 PROYECTOS -->
-  <section class="sec sec--proj" id="proyectos" aria-labelledby="t-proj">
-    <div class="wrap">
-      <header class="sec-head sec-head--row" data-r>
-        <div>
-          <p class="eyebrow">02 — Proyectos</p>
-          <h2 id="t-proj">Proyectos</h2>
-          <p class="lead">Backend, bases de datos, frontend y herramientas, con código en GitHub.</p>
-        </div>
-        <p class="count"><span class="count__n">8</span> proyectos</p>
-      </header>
+<section class="sec sk" id="skills" data-n="03" aria-labelledby="t-sk">
+<span class="seg" aria-hidden="true"><i></i></span><span class="knot" aria-hidden="true"><b>03</b></span>
+<div class="wrap">
+<p class="mono lbl">03 — Skills</p>
+<h2 id="t-sk" class="h2"><span class="ln"><span>Conocimientos y</span></span> <span class="ln"><span>competencias</span></span></h2>
+<p class="sk-in" data-in>Nueve áreas con experiencia práctica y formación académica, orientadas a soporte, desarrollo y resolución de problemas.</p>
+<div class="sw-g">
+<article class="sw" style="--pc:#B5251D" tabindex="0" aria-labelledby="sw0">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp0" width="40" height="40" patternUnits="userSpaceOnUse"><path fill="currentColor" d="M16 0h8v8h-8zM8 8h24v8H8zM0 16h40v8H0zM8 24h24v8H8zM16 32h8v8h-8z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp0)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw0"><span class="sw-i mono">01</span>Backend</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>C#</li><li>.NET</li><li>WinForms</li><li>Java</li><li>C++</li></ul>
+<ul class="sw-dl"><li>Aplicaciones de escritorio con validación de datos y formularios.</li><li>Integración con MySQL y operaciones CRUD.</li><li>Depuración, mantenimiento y mejora de aplicaciones existentes.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#ECECE8" tabindex="0" aria-labelledby="sw1">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="3" fill="none"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp1)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw1"><span class="sw-i mono">02</span>Bases de datos</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>MySQL</li><li>Workbench</li><li>XAMPP</li><li>Lucidchart</li></ul>
+<ul class="sw-dl"><li>Diseño de tablas, relaciones y restricciones.</li><li>Consultas SQL, operaciones CRUD y procedimientos básicos.</li><li>Optimización básica de consultas y respaldo / restauración.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#3A4FA3" tabindex="0" aria-labelledby="sw2">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp2" width="32" height="24" patternUnits="userSpaceOnUse"><path d="M0 18L8 6L16 18L24 6L32 18" stroke="currentColor" stroke-width="4" fill="none"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp2)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw2"><span class="sw-i mono">03</span>IA y automatización</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>ChatGPT</li><li>Cursor</li><li>n8n</li><li>APIs IA</li><li>MCP</li></ul>
+<ul class="sw-dl"><li>Prompts técnicos, APIs de IA y agentes inteligentes.</li><li>Automatización con n8n y arquitecturas basadas en agentes.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#E2A82B" tabindex="0" aria-labelledby="sw3">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp3" width="32" height="32" patternUnits="userSpaceOnUse"><path fill="currentColor" d="M0 24h32v8H0zM8 16h24v8H8zM16 8h16v8H16zM24 0h8v8h-8z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp3)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw3"><span class="sw-i mono">04</span>DevOps y ERP</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>Odoo</li><li>Docker</li><li>PostgreSQL</li><li>Linux</li></ul>
+<ul class="sw-dl"><li>ERP Odoo desplegado con Docker Compose.</li><li>PostgreSQL como base de datos del sistema.</li><li>Módulos de ventas, compras, inventario y facturación.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#1E7B5E" tabindex="0" aria-labelledby="sw4">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp4" width="40" height="24" patternUnits="userSpaceOnUse"><path d="M0 12L20 2L40 12L20 22Z" stroke="currentColor" stroke-width="3" fill="none"/><path fill="currentColor" d="M17 9h6v6h-6z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp4)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw4"><span class="sw-i mono">05</span>Frontend</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>HTML</li><li>CSS3</li><li>JavaScript</li></ul>
+<ul class="sw-dl"><li>Páginas web responsivas y estructuración semántica.</li><li>Diseño de interfaces y adaptación a distintos dispositivos.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#ECECE8" tabindex="0" aria-labelledby="sw5">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp5" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="currentColor" d="M10 2h4v20h-4zM2 10h20v4H2z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp5)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw5"><span class="sw-i mono">06</span>Soporte técnico</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>Windows</li><li>Help Desk</li><li>Quick Assist</li></ul>
+<ul class="sw-dl"><li>Mantenimiento preventivo y correctivo de hardware.</li><li>Instalación, configuración y actualización de Windows.</li><li>Soporte remoto con Quick Assist y Help Desk.</li><li>Documentación de incidencias.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#B5251D" tabindex="0" aria-labelledby="sw6">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp6" width="32" height="24" patternUnits="userSpaceOnUse"><path d="M0 20H10V6H26V16H18V12" stroke="currentColor" stroke-width="4" fill="none"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp6)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw6"><span class="sw-i mono">07</span>Redes</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>LAN</li><li>WLAN</li><li>DNS</li><li>TCP/IP</li></ul>
+<ul class="sw-dl"><li>Configuración de routers, switches y repetidores.</li><li>Direccionamiento IP, subredes y diagnóstico con Ping, Tracert e Ipconfig.</li><li>Cableado estructurado y redes LAN / WAN.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#3A4FA3" tabindex="0" aria-labelledby="sw7">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp7" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M4 4H28V28H4Z" stroke="currentColor" stroke-width="3" fill="none"/><path fill="currentColor" d="M12 12h8v8h-8z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp7)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw7"><span class="sw-i mono">08</span>Ciberseguridad</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>Seguridad web</li><li>Ethical Hacking</li><li>Pentesting</li></ul>
+<ul class="sw-dl"><li>Amenazas comunes: phishing, malware e ingeniería social.</li><li>HTTPS / SSL-TLS, SQL Injection y XSS.</li><li>Interés en pentesting y ethical hacking.</li></ul></div>
+</article>
+<article class="sw" style="--pc:#E2A82B" tabindex="0" aria-labelledby="sw8">
+<div class="sw-pat" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="sp8" width="24" height="16" patternUnits="userSpaceOnUse"><path fill="currentColor" d="M0 16L12 2L24 16Z"/></pattern></defs><rect class="swr" x="-64" y="0" width="200%" height="100%" fill="url(#sp8)"/></svg></div>
+<div class="sw-b"><h3 class="sw-t" id="sw8"><span class="sw-i mono">09</span>Herramientas</h3>
+<ul class="chips chips--s" aria-label="Tecnologías"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Visual Studio</li><li>Excel</li><li>Google Workspace</li><li>Canva</li></ul>
+<ul class="sw-dl"><li>Control de versiones con Git y repositorios en GitHub.</li><li>Informes y hojas de cálculo con fórmulas.</li><li>Presentaciones y herramientas colaborativas en la nube.</li></ul></div>
+</article>
+</div>
+<p class="mono sk-soft" data-in>Comunicación efectiva · Resolución de problemas · Trabajo en equipo · Aprendizaje autónomo · Adaptabilidad · Atención al usuario · Documentación técnica</p>
+</div>
+</section>
 
-      <div class="pstack" id="pstack">
+<div class="band" style="--a:#E2A82B;--b:#ECECE8" aria-hidden="true"><svg width="100%" height="48" focusable="false"><defs><pattern id="g3" width="56" height="48" patternUnits="userSpaceOnUse"><path fill="var(--a)" fill-rule="evenodd" d="M0 24L28 6L56 24L28 42ZM12 24L28 14L44 24L28 34Z"/><rect x="24" y="20" width="8" height="8" fill="var(--b)"/><rect x="26" y="0" width="4" height="4" fill="var(--b)"/><rect x="26" y="44" width="4" height="4" fill="var(--b)"/></pattern></defs><rect x="0" y="0" width="100%" height="48" fill="url(#g3)"/></svg></div>
 
-        <article class="pcard" style="--i:0">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/fximageswordpres" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <svg class="pmedia__svg" viewBox="0 0 800 420" role="img" aria-label="Ilustración: foto con marcas de recorte que se convierte a formato WebP" preserveAspectRatio="xMidYMid meet">
-                    <defs>
-                      <linearGradient id="fxbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1530"/><stop offset="1" stop-color="#081022"/></linearGradient>
-                      <radialGradient id="fxglow" cx="0.78" cy="0.3" r="0.6"><stop offset="0" stop-color="#22B8CF" stop-opacity=".28"/><stop offset="1" stop-color="#22B8CF" stop-opacity="0"/></radialGradient>
-                    </defs>
-                    <rect width="800" height="420" fill="url(#fxbg)"/>
-                    <rect width="800" height="420" fill="url(#fxglow)"/>
-                    <g stroke="rgba(255,255,255,.06)" stroke-width="1"><path d="M0 70H800M0 140H800M0 210H800M0 280H800M0 350H800M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420M700 0V420"/></g>
-                    <rect x="70" y="80" width="300" height="230" rx="10" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
-                    <polyline points="70,310 160,200 220,260 280,170 370,310" fill="none" stroke="#4C8DFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-                    <circle cx="300" cy="130" r="26" fill="#22B8CF" fill-opacity=".85"/>
-                    <g stroke="#8DB4FF" stroke-width="2" stroke-linecap="round"><path d="M54 80H86M70 64V96M386 80H354M370 64V96M54 310H86M70 326V294M386 310H354M370 326V294"/></g>
-                    <text x="70" y="352" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#A9B1C3">IMG_4021.JPG — 3.8 MB</text>
-                    <g fill="none" stroke="#F5F7FB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M400 195H470M452 177L470 195L452 213"/></g>
-                    <rect x="500" y="110" width="230" height="170" rx="10" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.5" stroke-dasharray="8 6"/>
-                    <polyline points="500,280 560,200 600,240 650,175 730,280" fill="none" stroke="#4C8DFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-                    <circle cx="670" cy="146" r="18" fill="#22B8CF" fill-opacity=".85"/>
-                    <rect x="500" y="300" width="96" height="30" rx="15" fill="#2F5BFF"/>
-                    <text x="548" y="320" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#F5F7FB">.WEBP</text>
-                    <text x="610" y="320" font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#A9B1C3">fondo: quitado</text>
-                  </svg>
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">01</span><span class="pmeta__k">Automatización · IA · Imágenes</span></p>
-                <h3 class="pbody__t">FX Images — Carga masiva de productos</h3>
-                <p class="pbody__d">Aplicación de escritorio en Python que toma las fotos del cliente y una hoja de Excel, las convierte a WebP, mejora la luz y quita el fondo, y crea cada producto como borrador en la tienda. Una IA sugiere nombres y elige las mejores fotos.</p>
-                <ul class="chips"><li>Python</li><li>IA</li><li>REST API</li><li>Excel</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/fximageswordpres" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — FX Images</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
+<section class="sec tl" id="trayectoria" data-n="04" aria-labelledby="t-tl">
+<span class="seg" aria-hidden="true"><i></i></span><span class="knot" aria-hidden="true"><b>04</b></span>
+<div class="wrap">
+<p class="mono lbl">04 — Trayectoria</p>
+<h2 id="t-tl" class="h2"><span class="ln"><span>Trayectoria</span></span> <span class="ln"><span>profesional</span></span></h2>
+<div class="tl-g">
+<div class="tl-c">
+<h3 class="mono tl-h">Experiencia</h3>
+<article class="tl-i"><p class="mono tl-y">2024 – 2025</p><h4>Asistente Administrativo</h4><p class="tl-o">Salón de Belleza</p><ul><li>Gestión de inventario físico y digital mediante Excel.</li><li>Control y validación de productos.</li><li>Registro de ventas y apoyo en control administrativo.</li><li>Apoyo con clientes en relación a citas.</li></ul></article>
+<article class="tl-i"><p class="mono tl-y">2023</p><h4>Practicante Bancario</h4><p class="tl-o">Entidad Bancaria</p><ul><li>Atención al cliente en servicios financieros: cobro de remesas, depósitos, pagos y cheques.</li><li>Realización de cuadres de caja diarios.</li><li>Manejo de sistema bancario transaccional.</li><li>Organización y control de documentación financiera.</li></ul></article>
+</div>
+<div class="tl-c">
+<h3 class="mono tl-h">Estudios</h3>
+<article class="tl-i"><p class="mono tl-y">Feb. 2024 — Actualmente</p><h4>Ingeniería en Sistemas</h4><p class="tl-o">Universidad Mariano Gálvez de Guatemala</p><ul><li>7mo semestre, en curso.</li></ul></article>
+<article class="tl-i"><p class="mono tl-y">Ene. 2022 — Oct. 2023</p><h4>Bachillerato en Ciencias y Letras</h4><p class="tl-o">Liceo Preuniversitario del Sur</p><ul><li>Con orientación en Computación.</li></ul></article>
+<h3 class="mono tl-h tl-h2">Certificaciones y cursos</h3>
+<article class="tl-i tl-s"><p class="mono tl-y">INTECAP</p><h4>Introducción a la Ciberseguridad</h4></article>
+<article class="tl-i tl-s"><p class="mono tl-y">INTECAP</p><h4>Programación en Java (consola)</h4></article>
+<article class="tl-i tl-s"><p class="mono tl-y">USAC</p><h4>Microsoft Excel, Word y Windows</h4></article>
+</div>
+</div>
+</div>
+</section>
 
-        <article class="pcard" style="--i:1">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia pmedia--contain">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/odoo-erp" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <img src="erpimagen.png" width="1600" height="463" alt="Captura del ERP Odoo desplegado con Docker" loading="lazy" decoding="async">
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">02</span><span class="pmeta__k">ERP · DevOps · Base de datos</span></p>
-                <h3 class="pbody__t">ERP en la nube con Odoo y Docker</h3>
-                <p class="pbody__d">Implementación de Odoo desplegado con Docker Compose sobre PostgreSQL, configurado con los módulos de ventas, compras, inventario y facturación para la operación completa de un negocio.</p>
-                <ul class="chips"><li>Odoo</li><li>Docker</li><li>PostgreSQL</li><li>Linux</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/odoo-erp" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — ERP con Odoo y Docker</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
+<div class="band" style="--a:#3A4FA3;--b:#E2A82B" aria-hidden="true"><svg width="100%" height="48" focusable="false"><defs><pattern id="g4" width="32" height="48" patternUnits="userSpaceOnUse"><path d="M0 34L16 10L32 34" fill="none" stroke="var(--a)" stroke-width="8"/><path d="M0 44L16 20L32 44" fill="none" stroke="var(--b)" stroke-width="4"/></pattern></defs><rect x="0" y="0" width="100%" height="48" fill="url(#g4)"/></svg></div>
 
-        <article class="pcard" style="--i:2">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <div class="pmedia__link">
-                  <img src="musicalimagen.png" width="1024" height="514" alt="Captura del sitio interactivo de la banda guatemalteca" loading="lazy" decoding="async">
-                </div>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">03</span><span class="pmeta__k">Frontend · 3D · Multimedia</span></p>
-                <h3 class="pbody__t">Sitio web interactivo para banda guatemalteca</h3>
-                <p class="pbody__d">Sitio web inmersivo para una banda guatemalteca, construido con Next.js y escenas 3D en Three.js. Presenta la identidad visual del grupo con navegación interactiva, animaciones y contenido multimedia.</p>
-                <ul class="chips"><li>Next.js</li><li>Three.js</li><li>React</li><li>Vercel</li></ul>
-                <p class="pnote">Demo a solicitud</p>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
+<section class="sec ct" id="contacto" data-n="05" aria-labelledby="t-ct">
+<span class="seg" aria-hidden="true"><i></i></span><span class="knot" aria-hidden="true"><b>05</b></span>
 
-        <article class="pcard" style="--i:3">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/inventariogitt" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <img src="Crudimagen.png" width="1280" height="638" alt="Pantalla del sistema de inventario con tabla de productos y botones de agregar, actualizar y eliminar" loading="lazy" decoding="async">
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">04</span><span class="pmeta__k">Backend · Base de datos · Escritorio</span></p>
-                <h3 class="pbody__t">Sistema de Inventario</h3>
-                <p class="pbody__d">Aplicación de escritorio para gestión de inventario con C# y .NET, conectada a base de datos SQL. Incluye control de productos, stock y reportes.</p>
-                <ul class="chips"><li>C#</li><li>.NET</li><li>SQL</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/inventariogitt" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — Sistema de Inventario</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
-
-        <article class="pcard" style="--i:4">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/viajes" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <img src="viajesimagen.png" width="1280" height="578" alt="Captura de la app de bitácora de viajes" loading="lazy" decoding="async">
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">05</span><span class="pmeta__k">Backend · Base de datos · CRUD</span></p>
-                <h3 class="pbody__t">Bitácora de Viajes</h3>
-                <p class="pbody__d">App de escritorio para registrar y gestionar viajes. CRUD completo con MySQL: guardar, editar y eliminar registros con lugar, fecha y costo.</p>
-                <ul class="chips"><li>C#</li><li>WinForms</li><li>MySQL</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/viajes" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — Bitácora de Viajes</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
-
-        <article class="pcard" style="--i:5">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/reportsForm" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <img src="excelimagen.png" width="1058" height="536" alt="Reporte de ventas exportado a Excel" loading="lazy" decoding="async">
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">06</span><span class="pmeta__k">Backend · Base de datos · Herramientas</span></p>
-                <h3 class="pbody__t">Sistema de Reportes de Ventas</h3>
-                <p class="pbody__d">Genera reportes dinámicos de productos más vendidos, ingresos y ventas por día. Exportación directa a Excel usando ClosedXML.</p>
-                <ul class="chips"><li>MySQL</li><li>WinForms</li><li>Excel</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/reportsForm" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — Sistema de Reportes de Ventas</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
-
-        <article class="pcard" style="--i:6">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <a class="pmedia__link" href="https://github.com/AntonyAquino/lateral-panel-extension" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                  <img src="extensionimagen.png" width="1024" height="520" alt="Panel lateral flotante de la extensión para Chrome" loading="lazy" decoding="async">
-                </a>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">07</span><span class="pmeta__k">Extensión web · Side Panel · Productividad</span></p>
-                <h3 class="pbody__t">Lateral Panel Extension — Chrome</h3>
-                <p class="pbody__d">Panel lateral flotante estilo Opera para Google Chrome con acceso instantáneo a WhatsApp, Instagram, TikTok, Discord y Twitch sin salir de la pestaña actual. Desarrollado con Manifest V3, Shadow DOM y animaciones GPU a 120 FPS sin dependencias.</p>
-                <ul class="chips"><li>Chrome MV3</li><li>JavaScript</li><li>Side Panel API</li><li>Shadow DOM</li></ul>
-                <a class="plink" href="https://github.com/AntonyAquino/lateral-panel-extension" target="_blank" rel="noopener">Ver en GitHub <span aria-hidden="true">↗</span><span class="sr"> — Lateral Panel Extension</span></a>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
-
-        <article class="pcard" style="--i:7">
-          <div class="pcard__inner">
-            <div class="pcard__card glass">
-              <div class="pmedia">
-                <div class="pmedia__link">
-                  <img src="skilluimagen.png" width="1024" height="523" alt="Vista previa de SkillU, marketplace universitario" loading="lazy" decoding="async">
-                </div>
-              </div>
-              <div class="pbody">
-                <p class="pmeta"><span class="pmeta__n">08</span><span class="pmeta__k">Marketplace · Servicios · Web app</span></p>
-                <h3 class="pbody__t">SkillU — Marketplace universitario <span class="chip chip--wip">En desarrollo</span></h3>
-                <p class="pbody__d">Una plataforma guatemalteca donde universitarios ofrecen servicios de calidad en un entorno seguro y confiable. Conecta talento estudiantil verificado con personas que necesitan apoyo académico y servicios especializados.</p>
-                <ul class="chips"><li>HTML/CSS</li><li>JavaScript</li><li>UI/UX</li><li>Vercel</li></ul>
-                <p class="pnote">Próximamente</p>
-              </div>
-            </div>
-            <span class="pcard__dim" aria-hidden="true"></span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 SKILLS -->
-  <section class="sec" id="skills" aria-labelledby="t-skills">
-    <div class="wrap">
-      <header class="sec-head" data-r>
-        <p class="eyebrow">03 — Skills</p>
-        <h2 id="t-skills">Conocimientos y competencias</h2>
-        <p class="lead">Áreas técnicas y profesionales con experiencia práctica y formación académica, orientadas a soporte, desarrollo y resolución de problemas.</p>
-      </header>
-
-      <div class="skills" id="skillsGrid">
-
-        <article class="skill skill--backend glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
-          <h3>Desarrollo Backend</h3>
-          <ul class="skill__list">
-            <li>Aplicaciones de escritorio con validación de datos y formularios.</li>
-            <li>Integración con MySQL y operaciones CRUD.</li>
-            <li>Depuración, mantenimiento y mejora de aplicaciones existentes.</li>
-          </ul>
-          <ul class="chips"><li>C#</li><li>.NET</li><li>WinForms</li><li>Java</li><li>C++</li></ul>
-        </article>
-
-        <article class="skill skill--db glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
-          <h3>Bases de datos</h3>
-          <ul class="skill__list">
-            <li>Diseño de tablas, relaciones y restricciones.</li>
-            <li>Consultas SQL, operaciones CRUD y procedimientos básicos.</li>
-            <li>Optimización básica de consultas y respaldo / restauración.</li>
-          </ul>
-          <ul class="chips"><li>MySQL</li><li>SQL</li><li>Workbench</li><li>XAMPP</li></ul>
-        </article>
-
-        <article class="skill skill--ai glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span>
-          <h3>IA y automatización</h3>
-          <ul class="skill__list">
-            <li>Prompts técnicos, APIs de IA y agentes inteligentes.</li>
-            <li>Automatización con n8n y arquitecturas basadas en agentes.</li>
-            <li>Asistencia al desarrollo con ChatGPT y Cursor.</li>
-          </ul>
-          <ul class="chips"><li>n8n</li><li>Agentes IA</li><li>MCP</li><li>APIs de IA</li></ul>
-        </article>
-
-        <article class="skill skill--devops glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>
-          <h3>DevOps y ERP</h3>
-          <ul class="skill__list">
-            <li>Odoo desplegado con Docker Compose sobre PostgreSQL.</li>
-            <li>Módulos de ventas, compras, inventario y facturación.</li>
-            <li>Control de versiones con Git y repositorios en GitHub; documentación de cambios.</li>
-          </ul>
-          <ul class="chips"><li>Odoo</li><li>Docker</li><li>PostgreSQL</li><li>Linux</li><li>Git</li></ul>
-        </article>
-
-        <article class="skill skill--front glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 13h6M7 16h4"/></svg></span>
-          <h3>Frontend</h3>
-          <ul class="skill__list">
-            <li>Páginas web responsivas y estructuración semántica.</li>
-            <li>Diseño de interfaces y adaptación a distintos dispositivos.</li>
-          </ul>
-          <ul class="chips"><li>HTML</li><li>CSS3</li><li>UI responsive</li></ul>
-        </article>
-
-        <article class="skill skill--soporte glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1.5-2 2-5 2"/></svg></span>
-          <h3>Soporte técnico</h3>
-          <ul class="skill__list">
-            <li>Mantenimiento preventivo y correctivo de hardware (limpieza, diagnóstico de fallas).</li>
-            <li>Ensamblaje y desensamblaje de equipos de cómputo.</li>
-            <li>Instalación, configuración y actualización de Windows y software común.</li>
-            <li>Soporte remoto con Quick Assist y documentación de incidencias.</li>
-          </ul>
-          <ul class="chips"><li>Windows</li><li>Help Desk</li><li>Quick Assist</li></ul>
-        </article>
-
-        <article class="skill skill--redes glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg></span>
-          <h3>Redes</h3>
-          <ul class="skill__list">
-            <li>Configuración de routers, switches y repetidores.</li>
-            <li>Direccionamiento IP, subredes y diagnóstico con Ping, Tracert e Ipconfig.</li>
-            <li>Configuración y verificación de DNS y redes WLAN.</li>
-            <li>Cableado estructurado y redes LAN / WAN.</li>
-          </ul>
-          <ul class="chips"><li>LAN</li><li>WAN</li><li>WLAN</li><li>DNS</li><li>TCP/IP</li></ul>
-        </article>
-
-        <article class="skill skill--seg glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
-          <h3>Ciberseguridad</h3>
-          <ul class="skill__list">
-            <li>Amenazas comunes: phishing, malware e ingeniería social.</li>
-            <li>HTTPS / SSL-TLS, SQL Injection y XSS.</li>
-            <li>Interés en pentesting, ethical hacking y seguridad web.</li>
-          </ul>
-          <ul class="chips"><li>Seguridad web</li><li>Pentesting</li><li>Ethical Hacking</li></ul>
-        </article>
-
-        <article class="skill skill--tools glass" data-r>
-          <span class="skill__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18M11 13v2h2v-2"/></svg></span>
-          <h3>Herramientas y ofimática</h3>
-          <ul class="skill__list">
-            <li>Ofimática: Excel · Word · PowerPoint · Google Workspace</li>
-            <li>Habilidades: comunicación efectiva · resolución de problemas · trabajo en equipo · aprendizaje autónomo · adaptabilidad · atención al usuario · documentación técnica</li>
-          </ul>
-          <ul class="chips"><li>Excel</li><li>Word</li><li>PowerPoint</li><li>Google Workspace</li></ul>
-        </article>
-
-      </div>
-    </div>
-
-    <div class="wrap">
-      <div class="marquee glass" aria-label="Tecnologías" data-r>
-        <div class="marquee__track">
-          <ul class="marquee__set">
-            <li>C#</li><li>.NET</li><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>Docker</li><li>Odoo</li><li>Python</li><li>n8n</li><li>Git</li><li>Next.js</li><li>Three.js</li>
-          </ul>
-          <ul class="marquee__set" aria-hidden="true">
-            <li>C#</li><li>.NET</li><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>Docker</li><li>Odoo</li><li>Python</li><li>n8n</li><li>Git</li><li>Next.js</li><li>Three.js</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 04 TRAYECTORIA -->
-  <section class="sec" id="trayectoria" aria-labelledby="t-path">
-    <div class="wrap">
-      <header class="sec-head" data-r>
-        <p class="eyebrow">04 — Trayectoria</p>
-        <h2 id="t-path">Trayectoria</h2>
-        <p class="lead">Experiencia práctica y formación académica.</p>
-      </header>
-
-      <div class="path">
-        <div class="path__col glass" data-r>
-          <h3 class="path__t">Experiencia</h3>
-          <div class="tl">
-            <div class="tl__line" aria-hidden="true"><span class="tl__fill"></span></div>
-            <ol class="tl__list">
-              <li class="tl__item">
-                <span class="tl__dot" aria-hidden="true"></span>
-                <p class="tl__when">2024 — 2025</p>
-                <h4>Asistente Administrativo</h4>
-                <p class="tl__org">Salón de Belleza</p>
-                <ul>
-                  <li>Gestión de inventario físico y digital mediante Excel.</li>
-                  <li>Control y validación de productos.</li>
-                  <li>Registro de ventas y apoyo en control administrativo.</li>
-                  <li>Apoyo con clientes en relación a citas.</li>
-                </ul>
-              </li>
-              <li class="tl__item">
-                <span class="tl__dot" aria-hidden="true"></span>
-                <p class="tl__when">2023</p>
-                <h4>Practicante Bancario</h4>
-                <p class="tl__org">Entidad bancaria</p>
-                <ul>
-                  <li>Atención al cliente en servicios financieros: cobro de remesas, depósitos, pagos y cheques.</li>
-                  <li>Cuadres de caja diarios y manejo de sistema bancario transaccional.</li>
-                  <li>Organización y control de documentación financiera.</li>
-                </ul>
-              </li>
-            </ol>
-          </div>
-        </div>
-
-        <div class="path__col glass" data-r>
-          <h3 class="path__t">Educación</h3>
-          <div class="tl">
-            <div class="tl__line" aria-hidden="true"><span class="tl__fill"></span></div>
-            <ol class="tl__list">
-              <li class="tl__item">
-                <span class="tl__dot" aria-hidden="true"></span>
-                <p class="tl__when">Feb. 2024 — hoy</p>
-                <h4>Ingeniería en Sistemas</h4>
-                <p class="tl__org">Universidad Mariano Gálvez de Guatemala · 7mo semestre, en curso</p>
-              </li>
-              <li class="tl__item">
-                <span class="tl__dot" aria-hidden="true"></span>
-                <p class="tl__when">2022 — 2023</p>
-                <h4>Bachillerato en Ciencias y Letras</h4>
-                <p class="tl__org">Liceo Preuniversitario del Sur · Orientación en Computación</p>
-              </li>
-            </ol>
-          </div>
-
-          <h3 class="path__t path__t--cert">Certificaciones y cursos</h3>
-          <ul class="certs">
-            <li><span>Introducción a la Ciberseguridad</span><span class="certs__org">INTECAP</span></li>
-            <li><span>Programación en Java (consola)</span><span class="certs__org">INTECAP</span></li>
-            <li><span>Microsoft Excel, Word y Windows</span><span class="certs__org">USAC</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 05 CONTACTO -->
-  <section class="sec sec--contact" id="contacto" aria-labelledby="t-contact">
-    <div class="wrap">
-      <div class="contact glass" data-r>
-        <p class="eyebrow">05 — Contacto</p>
-        <h2 id="t-contact">Hablemos</h2>
-        <p class="lead">Si te interesa mi perfil, estoy abierto a prácticas, colaboraciones y puestos de desarrollador junior. Escríbeme y platicamos.</p>
-
-        <ul class="crows">
-          <li class="crow">
-            <span class="crow__k">Correo</span>
-            <a class="crow__v" href="mailto:antonyaquino444@gmail.com">antonyaquino444@gmail.com</a>
-            <button class="copy" type="button" data-copy="antonyaquino444@gmail.com" aria-label="Copiar correo">Copiar</button>
-          </li>
-          <li class="crow">
-            <span class="crow__k">Teléfono / WhatsApp</span>
-            <a class="crow__v" href="https://wa.me/50252658783" target="_blank" rel="noopener">+502 5265 8783</a>
-            <button class="copy" type="button" data-copy="+502 5265 8783" aria-label="Copiar teléfono">Copiar</button>
-          </li>
-          <li class="crow">
-            <span class="crow__k">GitHub</span>
-            <a class="crow__v" href="https://github.com/AntonyAquino" target="_blank" rel="noopener">github.com/AntonyAquino</a>
-            <button class="copy" type="button" data-copy="https://github.com/AntonyAquino" aria-label="Copiar enlace de GitHub">Copiar</button>
-          </li>
-          <li class="crow">
-            <span class="crow__k">LinkedIn</span>
-            <a class="crow__v" href="https://linkedin.com/in/steven-aquinoo" target="_blank" rel="noopener">linkedin.com/in/steven-aquinoo</a>
-            <button class="copy" type="button" data-copy="https://linkedin.com/in/steven-aquinoo" aria-label="Copiar enlace de LinkedIn">Copiar</button>
-          </li>
-        </ul>
-
-        <div class="contact__cta">
-          <a class="btn btn--primary btn--lg magnetic" href="https://wa.me/50252658783" target="_blank" rel="noopener"><span class="btn__shine" aria-hidden="true"></span>Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a>
-          <p class="contact__loc">Guatemala · Presencial &amp; remoto</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="wrap">
+<p class="mono lbl">05 — Contacto</p>
+<h2 id="t-ct" class="h2 ct-h"><span class="ln"><span>Hablemos.</span></span></h2>
+<p class="ct-p" data-in>Si te interesa mi perfil estoy abierto a nuevas oportunidades como desarrollador junior. Disponible para proyectos, prácticas o colaboraciones. ¡No dudes en escribirme!</p>
+<div class="ct-stage">
+<a class="btn btn--p btn--xl lg lg-btn" href="https://wa.me/50252658783" target="_blank" rel="noopener" data-mag><span>Escribir por WhatsApp</span><span aria-hidden="true">→</span></a>
+<div class="ct-cardw"><div class="ct-emb" aria-hidden="true"><svg width="100%" height="100%" focusable="false"><defs><pattern id="cs" width="56" height="96" patternUnits="userSpaceOnUse" patternTransform="scale(2.6)"><path fill="#B5251D" fill-rule="evenodd" d="M0 24L28 6L56 24L28 42ZM12 24L28 14L44 24L28 34Z"/><rect x="24" y="20" width="8" height="8" fill="#E2A82B"/><path fill="#3A4FA3" fill-rule="evenodd" d="M0 72L28 54L56 72L28 90ZM12 72L28 62L44 72L28 82Z"/><rect x="24" y="68" width="8" height="8" fill="#ECECE8"/><rect x="26" y="46" width="4" height="4" fill="#1E7B5E"/><rect x="26" y="0" width="4" height="4" fill="#1E7B5E"/></pattern></defs><rect width="100%" height="100%" fill="url(#cs)"/></svg></div>
+<ul class="ct-card lg lg-card">
+<li><span class="mono ct-k">Email principal</span><a class="ct-v" href="mailto:antonyaquino444@gmail.com">antonyaquino444@gmail.com</a><button class="cp btn lg-flat" type="button" data-copy="antonyaquino444@gmail.com" aria-label="Copiar correo"><span>Copiar</span></button></li>
+<li><span class="mono ct-k">Teléfono / WhatsApp</span><a class="ct-v" href="https://wa.me/50252658783" target="_blank" rel="noopener">+502 5265 8783</a><button class="cp btn lg-flat" type="button" data-copy="+502 5265 8783" aria-label="Copiar teléfono"><span>Copiar</span></button></li>
+<li><span class="mono ct-k">Ubicación</span><span class="ct-v">Guatemala · Presencial &amp; Remoto</span><span></span></li>
+<li><span class="mono ct-k">GitHub</span><a class="ct-v" href="https://github.com/AntonyAquino" target="_blank" rel="noopener">github.com/AntonyAquino</a><span></span></li>
+<li><span class="mono ct-k">LinkedIn</span><a class="ct-v" href="https://linkedin.com/in/steven-aquinoo" target="_blank" rel="noopener">linkedin.com/in/steven-aquinoo</a><span></span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<div class="band" style="--a:#B5251D;--b:#ECECE8" aria-hidden="true"><svg width="100%" height="48" focusable="false"><defs><pattern id="g5" width="48" height="48" patternUnits="userSpaceOnUse"><path fill="var(--a)" d="M16 0h16v8H16zM8 8h32v8H8zM0 16h48v16H0zM8 32h32v8H8zM16 40h16v8H16z"/><path fill="var(--b)" d="M16 16h16v16H16z"/></pattern></defs><rect x="0" y="0" width="100%" height="48" fill="url(#g5)"/></svg></div>
 </main>
 
-<footer class="foot">
-  <div class="wrap foot__in">
-    <span>© 2026 Antony Aquino</span>
-    <span>Ingeniería en Sistemas · UMG</span>
-    <a href="#inicio">Volver arriba ↑</a>
-  </div>
+<footer class="ft">
+<p>© 2026 Antony Aquino — Todos los derechos reservados.</p>
+<p class="mono">Antony A. · Guatemala</p>
+<a class="mono ft-up" href="#inicio">Volver arriba ↑</a>
 </footer>
 
-<div class="toast glass" id="toast" role="status" aria-live="polite"></div>
+<div class="toast lg lg-pill mono" id="toast" role="status" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>

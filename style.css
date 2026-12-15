@@ -252,3 +252,5 @@ a.ct-v:hover{text-decoration:underline;text-underline-offset:4px}
 @media(prefers-reduced-transparency:reduce){.lg,.lens{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--s2)!important}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.lg{background:#17181B}.lens{background:rgba(255,255,255,.1)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.btn,.sw,.swr{transition:none}}
+
+.pj-wip{margin:10vh auto 0;max-width:1180px;padding:0 var(--pad,24px);text-align:center;color:var(--tx2,#8D9096);font-size:.82rem;letter-spacing:.04em;text-transform:uppercase}
